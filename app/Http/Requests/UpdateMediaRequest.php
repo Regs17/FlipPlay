@@ -27,6 +27,7 @@ class UpdateMediaRequest extends FormRequest
             'category' => 'sometimes|required|string|max:100',
             'genre' => 'sometimes|required|string|max:100',
             'description' => 'sometimes|required|string',
+            'poster' => 'sometimes|nullable|image|mimes:jpg,jpeg,png,webp|max:2048',
             'rating' => 'sometimes|required|numeric|min:0|max:10',
             'type' => 'sometimes|required|in:video,reading',
             'episode' => 'nullable|integer|min:1',

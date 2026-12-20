@@ -1,23 +1,47 @@
+# Laravel
 /.phpunit.cache
+/vendor
+/storage/*.key
+/storage/pail
+/bootstrap/cache/*.php
+
+# Environment dan konfigurasi rahasia
+.env
+.env.*
+!.env.example
+.env.backup
+.env.production
+
+# Frontend dependencies dan hasil build
 /node_modules
 /public/build
 /public/hot
+
+# Storage hasil generate
 /public/storage
-/storage/*.key
-/storage/pail
-/vendor
-.env
-.env.backup
-.env.production
-.phpactor.json
-.phpunit.result.cache
-Homestead.json
-Homestead.yaml
-npm-debug.log
-yarn-error.log
-/auth.json
+
+# Testing
+/.phpunit.result.cache
+
+# IDE dan editor
 /.fleet
 /.idea
 /.nova
 /.vscode
 /.zed
+.phpactor.json
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
+
+# Package manager
+npm-debug.log
+yarn-error.log
+
+# Composer authentication
+/auth.json
+
+# Homestead
+Homestead.json
+Homestead.yaml

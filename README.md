@@ -1,66 +1,231 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🎬 FlipPlay – Media Digital
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+FlipPlay merupakan aplikasi web untuk menampilkan dan mengelola koleksi media digital. Aplikasi ini memiliki dua jenis pengguna, yaitu **User** dan **Creator**, dengan hak akses yang berbeda.
 
-## About Laravel
+Project ini dikembangkan sebagai bagian dari Demo Modul 6 mata kuliah Pemrograman Web.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## ✨ Fitur Utama
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### User
+- Registrasi akun.
+- Login dan logout.
+- Melihat koleksi media digital.
+- Melihat informasi media.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### Creator
+- Login sebagai Creator.
+- Menambahkan media baru.
+- Mengubah informasi media.
+- Menghapus media.
+- Mengunggah poster atau gambar media.
 
-## Learning Laravel
+### Sistem
+- Autentikasi menggunakan JWT.
+- Pembatasan akses berdasarkan role.
+- Integrasi frontend dengan REST API.
+- Upload gambar menggunakan FormData.
+- Loading state dan error handling.
+- Penyimpanan gambar menggunakan Laravel Storage.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 🛠️ Teknologi yang Digunakan
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+**Frontend**
+- HTML
+- CSS
+- JavaScript
+- Fetch API
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+**Backend**
+- Laravel 12
+- PHP 8.3
+- MySQL
+- JWT Authentication
+- Laravel Storage
 
-## Laravel Sponsors
+**Tools**
+- Visual Studio Code
+- Laragon
+- Postman
+- Git dan GitHub
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## 📁 Struktur Project
 
-### Premium Partners
+```text
+flipplay-modul5/
+├── app/
+├── bootstrap/
+├── config/
+├── database/
+├── frontend/
+│   ├── CSS/
+│   ├── js/
+│   ├── index.html
+│   ├── login.html
+│   ├── register.html
+│   └── creator.html
+├── public/
+├── resources/
+├── routes/
+├── storage/
+├── tests/
+├── .env.example
+├── .gitignore
+├── artisan
+├── composer.json
+├── composer.lock
+└── README.md
+```
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+## ⚙️ Persyaratan Instalasi
 
-## Contributing
+Pastikan perangkat sudah memiliki:
+- PHP 8.3 atau versi yang kompatibel.
+- Composer.
+- MySQL.
+- Laragon atau lingkungan server lokal lainnya.
+- Visual Studio Code.
+- Browser.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## 🚀 Cara Menjalankan Project
 
-## Code of Conduct
+### 1. Clone Repository
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+```bash
+git clone https://github.com/USERNAME/flipplay-modul5.git
+```
 
-## Security Vulnerabilities
+Masuk ke folder project:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+```bash
+cd flipplay-modul5
+```
 
-## License
+### 2. Install Dependency Backend
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+```bash
+composer install
+```
+
+### 3. Konfigurasi Environment
+
+Salin `.env.example` menjadi `.env`.
+
+```bash
+copy .env.example .env
+```
+
+Sesuaikan konfigurasi database di file `.env`:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=flipplay_db
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Generate application key:
+
+```bash
+php artisan key:generate
+```
+
+Pastikan konfigurasi JWT sudah disiapkan sesuai konfigurasi project.
+
+### 4. Siapkan Database
+
+Buat database dengan nama:
+
+```text
+flipplay_db
+```
+
+Jalankan migrasi:
+
+```bash
+php artisan migrate
+```
+
+Jika project menggunakan seeder untuk data awal, jalankan seeder sesuai konfigurasi project.
+
+### 5. Siapkan Penyimpanan Gambar
+
+```bash
+php artisan storage:link
+```
+
+### 6. Jalankan Backend
+
+```bash
+php artisan serve
+```
+
+Backend berjalan pada:
+
+```text
+http://127.0.0.1:8000
+```
+
+### 7. Jalankan Frontend
+
+1. Buka folder `frontend` di Visual Studio Code.
+2. Jalankan file `index.html` menggunakan ekstensi Live Server.
+3. Pastikan backend Laravel sedang berjalan.
+4. Pastikan Base URL API pada `js/api.js` sesuai dengan alamat backend.
+
+Base URL API:
+
+```text
+http://127.0.0.1:8000/api
+```
+
+## 🔗 API Endpoint
+
+### Authentication
+
+| Method | Endpoint | Fungsi |
+|---|---|---|
+| POST | `/api/auth/register` | Registrasi |
+| POST | `/api/auth/login` | Login |
+| POST | `/api/auth/logout` | Logout |
+| GET | `/api/auth/me` | Informasi pengguna |
+
+### Media
+
+| Method | Endpoint | Fungsi |
+|---|---|---|
+| GET | `/api/media` | Menampilkan seluruh media |
+| GET | `/api/media/{id}` | Menampilkan detail media |
+
+Operasi tambah, ubah, dan hapus media tersedia melalui endpoint khusus Creator sesuai konfigurasi route backend.
+
+## 🔐 Autentikasi dan Hak Akses
+
+FlipPlay menggunakan JSON Web Token (JWT) untuk autentikasi pengguna.
+
+- User hanya dapat mengakses fitur yang diizinkan untuk role User.
+- Creator memiliki akses untuk mengelola koleksi media.
+- Endpoint yang dilindungi memerlukan token JWT.
+- Sistem menggunakan respons HTTP 401 untuk masalah autentikasi dan HTTP 403 untuk akses yang tidak diizinkan.
+
+## 📤 Upload File
+
+Upload gambar dilakukan menggunakan FormData dari frontend dan diproses oleh backend Laravel.
+
+Gambar disimpan menggunakan Laravel Storage dan dapat diakses melalui URL file yang dikembalikan oleh API.
+
+## 🛡️ Keamanan
+
+- File `.env` tidak boleh diunggah ke repository.
+- Gunakan `.env.example` sebagai contoh konfigurasi.
+- Jangan membagikan password atau kredensial rahasia.
+- Akses fitur dibatasi berdasarkan role pengguna.
+
+## 👨‍💻 Pengembang
+
+**FlipPlay – Demo Modul 6**
+
+Universitas Muhammadiyah Malang  
+Program Studi Informatika
+
