@@ -15,18 +15,28 @@ function setLoginData(token, user) {
 
 function updateAuthUI() {
     const token = getToken();
+    const role = localStorage.getItem("role");
+
     const loginLink = document.getElementById("login-link");
     const registerLink = document.getElementById("register-link");
     const logoutButton = document.getElementById("logout-button");
+    const creatorStudioLink = document.getElementById("creator-studio-link");
 
     if (token) {
         if (loginLink) loginLink.hidden = true;
         if (registerLink) registerLink.hidden = true;
         if (logoutButton) logoutButton.hidden = false;
+
+        // Hanya akun Creator yang dapat melihat menu ini
+        if (creatorStudioLink) {
+            creatorStudioLink.hidden = role !== "creator";
+        }
+
     } else {
         if (loginLink) loginLink.hidden = false;
         if (registerLink) registerLink.hidden = false;
         if (logoutButton) logoutButton.hidden = true;
+        if (creatorStudioLink) creatorStudioLink.hidden = true;
     }
 }
 
